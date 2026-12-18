@@ -2,7 +2,7 @@
 
 An interactive, browser-based traffic simulation designed to demonstrate intelligent traffic signal management, congestion monitoring, and adaptive traffic control strategies.
 
-🔗 Live Demo: "Launch Smart Traffic Simulator" (https://varshinicrethrex.github.io/Smart-Traffic-Management-System/)
+🔗 Live Demo: "Launch Smart Traffic Simulator" https://varshinicretherx.github.io/Smart-Traffic-Management-System/
 
 📂 GitHub Repository: "Smart Traffic Management System" (https://github.com/varshinicrethrex/Smart-Traffic-Management-System)
 
@@ -52,7 +52,7 @@ Run the Project Online
 
 Open the live simulator:
 
-👉 "Smart Traffic Management Simulator" (https://varshinicrethrex.github.io/Smart-Traffic-Management-System/)
+👉 "Smart Traffic Management Simulator" https://varshinicretherx.github.io/Smart-Traffic-Management-System/
 
 Run Locally
 
